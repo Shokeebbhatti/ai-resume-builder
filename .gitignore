@@ -1,0 +1,18 @@
+# Node modules
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.env
+venv/
+env/
+.venv/
+
+# Docker
+.docker/
+
+# OS generated files
+.DS_Store
+Thumbs.db
